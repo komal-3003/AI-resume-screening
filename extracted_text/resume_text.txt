@@ -1,0 +1,122 @@
+KOMAL A
+
+AI Engineer | Data Scientist | ML Engineer
++91 7411315811 komalanand3003@gmail.com https://github.com/komal-3003
+https://www.linkedin.com/in/komal-anand-390b24269/ https://komal-3003.github.io/Portfolio-Komal/
+PROFILE
+Entry-level Data Scientist and AI Engineer skilled in Python, SQL, Machine Learning, and Data Analytics. Experienced in
+building predictive models and AI-driven solutions through hands-on projects. Strong knowledge of data analysis,
+problem-solving and AI technologies for real-world applications.
+EDUCATION
+Bachelor of Engineering in Computer Science & Engineering
+M S Engineering College, Bengaluru |2021 - 2025
+
+CGPA: 8.24 CGPA
+Pre University Course
+Christ Junior College | 2019 - 2021
+SKILLS
+Technical Skills
+Programming languages: Python, JavaScript, PHP, HTML, CSS
+
+Artificial Intelligence: Natural Language Processing (NLP), Computer Vision (CV), Machine Learning (ML) &
+Deep Learning (DL)
+
+Data Visualization Tools: Matplotlib, Seaborn, Power BI, Excel
+
+Data Manipulation Tools: SQL, MongoDB
+Data Processing and Transformation: NumPy, Pandas
+
+Data Modeling: SciKit-Learn, Keras, TensorFlow
+
+Version Control: Git
+
+Design & Prototyping Tools: Figma
+
+
+Soft Skills
+Communication, Problem Solving, Team Collaboration, Time Management
+EXPERIENCE
+AVIVA SMART S OLUTION PVT LTD. (Part Time) Mar 2026 - Present
+
+WordPress Developer
+Developed and maintained a responsive WordPress website based on project requirements.
+
+Customized website layouts, themes and functionality for better experience
+
+Improved on-page SEO performance and increased SEO score up to 87.
+
+Manage content, updates, website optimization, performance improvements.
+URBAN STANDZ PVT LTD. (Internship) Mar 2025 - Sep 2025
+
+Web Developer Intern
+Developed responsive websites using HTML, CSS, JavaScript, PHP and MySQL.
+
+Assisted in frontend and backend web development.
+
+Implemented dynamic website features and improved user experience.
+
+Performed debugging, testing and basic website optimization.
+
+Collaborated with team members to ensure timely project delivery.
+PROJECTS
+ML Framework for Predicting & Enhancing Students’ Emotion and Satisfaction in Online Education
+
+Developed an ML-based online learning system for emotion and satisfaction prediction using facial
+recognition and feedback analysis.
+
+Implemented real-time emotion detection and automated attendance tracking using face
+recognition.
+
+Built an NLP-based feedback analysis module to identify student engagement and satisfaction
+trends.
+
+Integrated analytics dashboards and Telegram notifications for monitoring student performance and
+engagement.
+Movie Recommendation System
+Developed an AI-based Movie Recommendation System using TF-IDF similarity & TMDB API
+integration.
+
+Built a Streamlit and FastAPI web application for movie search and personalized recommendations.
+
+Implemented cosine similarity and NLP techniques to recommend similar movies based on user
+input.
+
+Integrated real-time movie metadata including posters, ratings, and overviews using TMDB API.
+
+Optimized backend performance for fast and interactive recommendation results.
+Heart Stroke Prediction using Logistic Regression
+
+Developed a Heart Stroke Prediction system using Logistic Regression and healthcare datasets.
+
+Performed data preprocessing, EDA, feature engineering, and model evaluation using Scikit-learn.
+
+Built a Streamlit web application for real-time heart disease risk prediction.
+
+Utilized Python, Pandas, NumPy, and ML techniques for healthcare analytics.
+Emotion Detection System using NLP & Machine Learning
+
+Developed an NLP-based Emotion Detection system using TF-IDF Vectorization and LinearSVC for text
+emotion classification.
+
+Performed text preprocessing, tokenization, stopword removal, and feature extraction to improve
+prediction accuracy.
+
+Trained and evaluated Machine Learning models achieving ~89% accuracy for emotion prediction.
+
+Built an interactive Streamlit web application for real-time emotion detection from user-entered
+text.
+CERTIFICATION COURSES
+AI Engineer - Datamites Dec 2025 - Present
+
+Pursuing AI and Python training focused on AI Engineer, Machine Learning and Data Analytics.
+
+
+Java Full Stack - TNSIF Jun 2024- Dec 2024
+
+Received training on java full stack
+LANGUAGES
+English |Fluent
+
+Kannada |Fluent
+
+Hindi|Fluent

@@ -1,0 +1,17 @@
+artificial intelligence
+c
+css
+deep learning
+fastapi
+git
+github
+html
+java
+javascript
+machine learning
+mysql
+nlp
+php
+python
+sql
+tensorflow

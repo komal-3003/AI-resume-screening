@@ -1,0 +1,17 @@
+Python Developer
+
+Requirements:
+
+- Strong knowledge of Python
+- Experience with SQL and MySQL
+- Knowledge of HTML, CSS, JavaScript
+- Experience with React
+- Familiarity with Git and GitHub
+- Understanding of Machine Learning concepts
+
+Responsibilities:
+
+- Develop web applications
+- Work with databases
+- Collaborate with frontend developers
+- Maintain existing applications
